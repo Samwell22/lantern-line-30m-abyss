@@ -1,0 +1,5 @@
+# lantern-line-30m-abyss
+
+**LANTERN LINE — 30m Abyss.** *Cast into the twilight trench. Read the tension. Outlast the tide.*
+
+A twilight cross-section fishing arcade: charge a cast from a lantern sampan, steer the glowing lure through three depth zones (5m / 15m / 30m), then fight the tension tug-of-war. Hold to pull, but when the fish flashes red for its Rage Dash, release in time for a Perfect Release golden pull — hold through the dash and the line snaps at 100% tension. Seven species from Sunspot Darter to the crowned Gilded Leviathan, Clean Catch combo multiplier up to x4, inline LINE / LAMP / SINK upgrades bought with gold mid-run (keys 1/2/3), a Golden Tide event that pays double, and a 150-second lantern-oil clock that every catch refuels. Title, how-to-play, settings (music/SFX sliders, sound test), pause and game-over summary included. Mouse or keyboard (hold click/SPACE, A/D or mouse steer, P pause, M mute). Fully offline: painterly WebP sprites (background, lantern sampan, seven species) with slice-wave swim animation, brass-and-glass HUD, procedural WebAudio sound, zero external network requests.
